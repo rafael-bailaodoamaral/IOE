@@ -6,6 +6,10 @@
 <img width="1565" height="896" alt="Screenshot 2026-12-11 073656" src="https://github.com/user-attachments/assets/c30e6af3-f2a0-4c2f-83d5-f79fab4b1a9b" />
 <img width="914" height="612" alt="Screenshot 2026-12-06 193846" src="https://github.com/user-attachments/assets/aa4e01be-6f95-4503-96ff-ef69ce662983" />
 
+# Übungs LB
+<img width="1437" height="1188" alt="Screenshot 2026-12-11 074331" src="https://github.com/user-attachments/assets/70d226b1-e41a-4257-9403-49d87cf87790" />
+
+
 # Theorie
 <img width="456" height="277" alt="Screenshot 2026-12-10 141751" src="https://github.com/user-attachments/assets/269d1d34-8d02-4d04-bf09-d2176d0bf3c3" />
 <img width="772" height="282" alt="Screenshot 2026-12-10 141452" src="https://github.com/user-attachments/assets/71597605-174d-4bc9-aa0b-b35e3f0d8349" />
